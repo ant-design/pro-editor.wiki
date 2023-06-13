@@ -1,13 +1,15 @@
-## Release
+## Release 规则
 
-目前根据 commit 规则进行语义化发布。
+### 自动发布
+> 默认根据 commit 规则进行语义化自动发布。
+
 - 目前仓库下存在 `main`, `alpha`, `beta`, `rc` 分支，推送到对应分支会打对应的 tag。
 - 发包逻辑是 `feat`、`style`、`fix`、`build`、`perf` 这几个会触发发布，`chore`、`docs` 等不会
 - `feat` 会 `+0.1.0`，其他 `+0.0.1`
 
 
-## 手动发布
-> 特殊情况需要手动发布时参考下面
+### 手动发布
+> 特殊情况需要手动发布时参考
 
 - 执行 `rm -rf node_modules && npm i`，如果有 `.lock` 文件，最好删除后进行安装，确保 `node_modules` 目录是最新的。
 - 执行 `npm run test` 确保测试用例通过。
