@@ -5,6 +5,7 @@
 
 - 目前仓库下存在 `main`, `alpha`, `beta`, `rc` 分支，推送到对应分支会打对应的 tag。
 - 发包逻辑是 `feat`、`style`、`fix`、`build`、`perf` 这几个会触发发布，`chore`、`docs` 等不会
+- 注意如果需要发包，则对应的 gitmoji 需要加入到 commit 消息中，以及 squash 的情况下记得要加 gitmoji。
 - `feat` 会 `+0.1.0`，其他 `+0.0.1`
 
 
